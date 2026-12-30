@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="40" viewBox="0 0 168 40" role="img" aria-labelledby="title desc">
+  <title id="title">E-mail</title>
+  <desc id="desc">Enviar e-mail para Joseph Borges</desc>
+  <style>
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="0.6" y="0.6" width="166.8" height="38.8" rx="19.4" fill="#123348" stroke="#84B3CE" stroke-opacity="0.25" stroke-width="1.2"/>
+  <g transform="translate(51 12) scale(0.6667)" fill="none" stroke="#84B3CE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></g>
+  <text x="75" y="24.6" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#F5EEDD">E-mail</text>
+</svg>

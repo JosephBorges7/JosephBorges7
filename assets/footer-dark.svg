@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" role="img" aria-labelledby="title desc">
+  <title id="title">Joseph Borges Morais — Rodapé</title>
+  <desc id="desc">Citação: Bons sistemas não nascem da ferramenta da moda — nascem de dados confiáveis e arquitetura bem pensada.</desc>
+  <style>
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <clipPath id="footClip"><rect x="1" y="1" width="1198" height="130" rx="18"/></clipPath>
+    <pattern id="fgrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#84B3CE" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="fgridFade" cx="0.5" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="0.6" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="fgridMask" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="132">
+      <rect width="1200" height="132" fill="url(#fgridFade)"/>
+    </mask>
+    <radialGradient id="fglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#84B3CE" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#84B3CE" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0.6" y="0.6" width="1198.8" height="130.8" rx="18" fill="#0C2434"/>
+  <g clip-path="url(#footClip)">
+    <rect width="1200" height="132" fill="url(#fgrid)" mask="url(#fgridMask)"/>
+    <ellipse cx="600" cy="40" rx="420" ry="110" fill="url(#fglow)" opacity="0.7"/>
+  </g>
+  <rect x="0.6" y="0.6" width="1198.8" height="130.8" rx="18" fill="none" stroke="#84B3CE" stroke-opacity="0.25" stroke-width="1.2"/>
+  <text x="600" y="54" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" fill="#84B3CE">“Bons sistemas não nascem da ferramenta da moda — nascem de dados confiáveis e arquitetura bem pensada.”</text>
+  <line x1="40" y1="80.5" x2="1160" y2="80.5" stroke="#84B3CE" stroke-opacity="0.25" stroke-width="1"/>
+  <rect x="40" y="94" width="22" height="22" rx="6" fill="#84B3CE"/>
+  <text x="51" y="109" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="800" fill="#0C2434">JB</text>
+  <text x="74" y="109" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2" fill="#D2D7CE">JOSEPH BORGES MORAIS · FEIRA DE SANTANA, BA</text>
+  <text x="1160" y="109" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#91B0C2">-- SELECT * FROM oportunidades WHERE impacto = <tspan fill="#F2A65A">'real'</tspan>;</text>
+</svg>

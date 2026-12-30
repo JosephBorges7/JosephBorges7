@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="264" viewBox="0 0 580 264" role="img" aria-labelledby="energy-monitor-dark-title energy-monitor-dark-desc">
+  <title id="energy-monitor-dark-title">Energy-Monitor — PIPELINE MEDALHÃO · ANOMALIAS · API</title>
+  <desc id="energy-monitor-dark-desc">Monitoramento energético com validação Pandera, camadas Bronze/Silver/Gold, detecção sazonal, causa raiz e FastAPI.</desc>
+  <defs>
+    <clipPath id="energy-monitor-dark-clip">
+      <rect x="1" y="1" width="578" height="262" rx="18"/>
+    </clipPath>
+    <pattern id="energy-monitor-dark-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#84B3CE" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="energy-monitor-dark-grid-grad" cx="88%" cy="22%" r="58%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="energy-monitor-dark-grid-mask">
+      <rect x="1" y="39" width="578" height="224" fill="url(#energy-monitor-dark-grid-grad)"/>
+    </mask>
+  </defs>
+
+  <g clip-path="url(#energy-monitor-dark-clip)">
+    <!-- Elevated card surface -->
+    <rect x="1" y="1" width="578" height="262" rx="18" fill="#123348"/>
+
+    <!-- Subtle blueprint grid whisper in upper-right corner -->
+    <rect x="1" y="39" width="578" height="224" fill="url(#energy-monitor-dark-grid)" mask="url(#energy-monitor-dark-grid-mask)"/>
+
+    <!-- Window chrome header -->
+    <rect x="1" y="1" width="578" height="38" fill="#081A26"/>
+    <rect x="1" y="1" width="578" height="2" fill="#84B3CE" fill-opacity="0.55"/>
+    <line x1="1" y1="39" x2="579" y2="39" stroke="#84B3CE" stroke-opacity="0.25" stroke-width="1"/>
+
+    <!-- Window dots -->
+    <g>
+      <circle cx="20" cy="20" r="4.2" fill="#F2A65A" fill-opacity="0.65"/>
+      <circle cx="33" cy="20" r="4.2" fill="#84B3CE" fill-opacity="0.52"/>
+      <circle cx="46" cy="20" r="4.2" fill="#F5EEDD" fill-opacity="0.28"/>
+    </g>
+
+    <!-- Monospace repo path -->
+    <text x="290" y="24" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#91B0C2">~/projetos/energy-monitor</text>
+
+    <!-- Uppercase domain tag -->
+    <text x="558" y="24" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.9" fill="#84B3CE">DATA · API</text>
+
+    <!-- Minimalist domain corner badge -->
+    <rect x="518" y="54" width="38" height="38" rx="10" fill="#84B3CE" fill-opacity="0.10" stroke="#84B3CE" stroke-opacity="0.24" stroke-width="1"/>
+    <path d="M526 74 H530.5 L533.5 65.5 L538 80.5 L541.5 71 L544 74 H548" fill="none" stroke="#84B3CE" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="528" y1="83.5" x2="546" y2="83.5" stroke="#84B3CE" stroke-opacity="0.45" stroke-width="1.4" stroke-linecap="round"/>
+
+    <!-- Title & Subtitle -->
+    <text x="24" y="74" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.3" fill="#F5EEDD">Energy-Monitor</text>
+    <text x="24" y="95" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.8" fill="#84B3CE">PIPELINE MEDALHÃO · ANOMALIAS · API</text>
+
+    <!-- 2-line architectural summary -->
+    <text x="24" y="122" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#D2D7CE">Monitoramento energético com validação Pandera, camadas</text>
+    <text x="24" y="142" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#D2D7CE">Bronze/Silver/Gold, detecção sazonal, causa raiz e FastAPI.</text>
+
+    <!-- Body hairline divider -->
+    <line x1="24" y1="162" x2="556" y2="162" stroke="#84B3CE" stroke-opacity="0.16" stroke-width="1"/>
+
+    <!-- Tech pills -->
+    <g>
+      <rect x="24" y="174" width="65" height="24" rx="12" fill="#84B3CE" fill-opacity="0.14" stroke="#84B3CE" stroke-opacity="0.28" stroke-width="1"/>
+      <text x="56.5" y="189.8" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#B0D0E3">Python</text>
+      <rect x="97" y="174" width="72" height="24" rx="12" fill="#84B3CE" fill-opacity="0.14" stroke="#84B3CE" stroke-opacity="0.28" stroke-width="1"/>
+      <text x="133.0" y="189.8" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#B0D0E3">FastAPI</text>
+      <rect x="177" y="174" width="94" height="24" rx="12" fill="#84B3CE" fill-opacity="0.14" stroke="#84B3CE" stroke-opacity="0.28" stroke-width="1"/>
+      <text x="224.0" y="189.8" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#B0D0E3">PostgreSQL</text>
+      <rect x="279" y="174" width="72" height="24" rx="12" fill="#84B3CE" fill-opacity="0.14" stroke="#84B3CE" stroke-opacity="0.28" stroke-width="1"/>
+      <text x="315.0" y="189.8" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#B0D0E3">Pandera</text>
+      <rect x="359" y="174" width="137" height="24" rx="12" fill="#84B3CE" fill-opacity="0.14" stroke="#84B3CE" stroke-opacity="0.28" stroke-width="1"/>
+      <text x="427.5" y="189.8" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#B0D0E3">Isolation Forest</text>
+    </g>
+
+    <!-- Bottom bar: left micro-metric + right accent CTA pill -->
+    <circle cx="28" cy="232" r="3" fill="#10B981" fill-opacity="0.90"/>
+    <text x="38" y="235.8" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#91B0C2">Medalhão · Pandera · Docker</text>
+
+    <rect x="422" y="218" width="134" height="28" rx="14" fill="#84B3CE"/>
+    <text x="434" y="236" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0C2434">Ver código-fonte</text>
+    <path d="M534.5 235.5 L542.5 227.5 M536.5 227.5 L542.5 227.5 L542.5 233.5" fill="none" stroke="#0C2434" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="1" y="1" width="578" height="262" rx="18" fill="none" stroke="#84B3CE" stroke-opacity="0.25" stroke-width="1.2"/>
+</svg>

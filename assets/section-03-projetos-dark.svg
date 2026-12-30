@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="68" viewBox="0 0 1200 68" role="img">
+  <title>PROJETOS EM destaque — Joseph Borges Morais</title>
+  <circle cx="6" cy="15" r="5.5" fill="#84B3CE" fill-opacity="0.16"/>
+  <circle cx="6" cy="15" r="3.5" fill="#84B3CE"/>
+  <text x="18" y="19" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.0" fill="#91B0C2">-- 03 // PORTFÓLIO</text>
+  <text x="2" y="54"><tspan font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="0.5" fill="#F5EEDD">PROJETOS EM </tspan><tspan dx="3" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-style="italic" font-weight="400" fill="#84B3CE">destaque</tspan></text>
+  <circle cx="370" cy="44" r="1.8" fill="#84B3CE" fill-opacity="0.55"/>
+  <line x1="370" y1="44" x2="1192" y2="44" stroke="#84B3CE" stroke-opacity="0.32" stroke-width="1.1"/>
+  <circle cx="1195.5" cy="44" r="2.6" fill="#84B3CE"/>
+</svg>

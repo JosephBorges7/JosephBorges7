@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="40" viewBox="0 0 168 40" role="img" aria-labelledby="title desc">
+  <title id="title">Portfólio</title>
+  <desc id="desc">Abrir o portfólio de Joseph Borges</desc>
+  <style>
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="0.6" y="0.6" width="166.8" height="38.8" rx="19.4" fill="#16587B" stroke="#16587B" stroke-opacity="1" stroke-width="1.2"/>
+  <g transform="translate(33 12) scale(0.6667)" fill="none" stroke="#F5EEDD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></g>
+  <text x="57" y="24.6" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#F5EEDD">Portfólio</text>
+  <g transform="translate(123 14) scale(0.5)" fill="none" stroke="#F5EEDD" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></g>
+</svg>

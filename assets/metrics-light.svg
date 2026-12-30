@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="112" viewBox="0 0 1200 112" role="img" aria-labelledby="title desc">
+  <title id="title">Métricas — Joseph Borges Morais</title>
+  <desc id="desc">Quatro indicadores: 8º semestre de Sistemas de Informação no IFBA, mais de 4.000 usuários em operação, 160 horas de sistemas embarcados e atuação full-cycle em dados, APIs e web.</desc>
+  <style>
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g id="kpi-1">
+    <rect x="0.6" y="4.6" width="280.8" height="102.8" rx="16" fill="#FCF9F2" stroke="#16587B" stroke-opacity="0.20" stroke-width="1.2"/>
+    <rect x="22" y="22" width="18" height="3" rx="1.5" fill="#1D6B95"/>
+    <text x="260" y="27" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#58859E" fill-opacity="0.8">01</text>
+    <text x="21" y="58" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="-0.4" fill="#16587B">8º Sem.</text>
+    <text x="22" y="78" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#1D6B95">SISTEMAS DE INFORMAÇÃO</text>
+    <text x="22" y="96" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#58859E">IFBA · Feira de Santana</text>
+  </g>
+  <g id="kpi-2">
+    <rect x="306.6" y="4.6" width="280.8" height="102.8" rx="16" fill="#FCF9F2" stroke="#16587B" stroke-opacity="0.20" stroke-width="1.2"/>
+    <rect x="328" y="22" width="18" height="3" rx="1.5" fill="#1D6B95"/>
+    <text x="566" y="27" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#58859E" fill-opacity="0.8">02</text>
+    <text x="327" y="58" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="-0.4" fill="#16587B">4.000+</text>
+    <text x="328" y="78" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#1D6B95">USUÁRIOS EM OPERAÇÃO</text>
+    <text x="328" y="96" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#58859E">Suporte TI &amp; Oracle SQL</text>
+  </g>
+  <g id="kpi-3">
+    <rect x="612.6" y="4.6" width="280.8" height="102.8" rx="16" fill="#FCF9F2" stroke="#16587B" stroke-opacity="0.20" stroke-width="1.2"/>
+    <rect x="634" y="22" width="18" height="3" rx="1.5" fill="#1D6B95"/>
+    <text x="872" y="27" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#58859E" fill-opacity="0.8">03</text>
+    <text x="633" y="58" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="-0.4" fill="#16587B">160h</text>
+    <text x="634" y="78" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#1D6B95">SISTEMAS EMBARCADOS</text>
+    <text x="634" y="96" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#58859E">Embarcatech / CEPEDI</text>
+  </g>
+  <g id="kpi-4">
+    <rect x="918.6" y="4.6" width="280.8" height="102.8" rx="16" fill="#FCF9F2" stroke="#16587B" stroke-opacity="0.20" stroke-width="1.2"/>
+    <rect x="940" y="22" width="18" height="3" rx="1.5" fill="#1D6B95"/>
+    <text x="1178" y="27" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#58859E" fill-opacity="0.8">04</text>
+    <text x="939" y="58" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="-0.4" fill="#16587B">Full-cycle</text>
+    <text x="940" y="78" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#1D6B95">DADOS, APIs &amp; WEB</text>
+    <text x="940" y="96" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#58859E">ETL · REST · Web &amp; Mobile</text>
+  </g>
+</svg>
